@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/HomeFragment"
+        android:icon="@drawable/ic_home"
+        android:title="หน้าหลัก"/>
+
+    <item
+        android:id="@+id/ProductFragment"
+        android:icon="@drawable/ic_product"
+        android:title="หน้าสินค้า"/>
+
+    <item
+        android:id="@+id/AddProductFragment"
+        android:icon="@drawable/ic_add"
+        android:title="เพิ่มสินค้า"/>
+
+    <item
+        android:id="@+id/NotificationFragment"
+        android:icon="@drawable/ic_notification"
+        android:title="แจ้งเตือน"/>
+
+    <item
+        android:id="@+id/accountFragment"
+        android:icon="@drawable/ic_account"
+        android:title="Cyo"/>
+
+</menu>
